@@ -6,7 +6,7 @@ import joblib
 
 
 def train():
-    df = load_data("../data/creditcard_dataset.csv")
+    df = load_data("/Users/suryaprkakash/Desktop/fraud-detection/data/creditcard_dataset.csv")
 
     X_train, X_test, y_train, y_test = preprocess(df)
 
@@ -18,7 +18,7 @@ def train():
     y_pred = model.predict(X_test)
     print(classification_report(y_test, y_pred))
 
-    joblib.dump(model, '../models/model.pkl')
+    joblib.dump(model, '/Users/suryaprkakash/Desktop/fraud-detection/models/model.pkl')
 
 if __name__ == "__main__":
     train()
